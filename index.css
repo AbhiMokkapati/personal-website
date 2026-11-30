@@ -9,26 +9,6 @@
   overflow: hidden;
 }
 
-.hero-blob {
-  position: absolute;
-  border-radius: 50%;
-  filter: blur(4px);
-  opacity: 0.5;
-  z-index: 0;
-}
-.blob-1 {
-  width: 340px; height: 340px;
-  background: var(--marigold);
-  top: -120px; left: 8%;
-  opacity: 0.35;
-}
-.blob-2 {
-  width: 260px; height: 260px;
-  background: var(--blue);
-  bottom: -80px; right: 4%;
-  opacity: 0.18;
-}
-
 .hero-copy { position: relative; z-index: 1; }
 
 .hero h1 {
@@ -36,20 +16,6 @@
   line-height: 1.08;
   margin: 0.5rem 0 1.25rem;
 }
-.wave {
-  display: inline-block;
-  margin-left: 0.15em;
-  animation: wave 2.4s ease-in-out infinite;
-  transform-origin: 70% 70%;
-}
-@keyframes wave {
-  0%, 60%, 100% { transform: rotate(0deg); }
-  10% { transform: rotate(16deg); }
-  20% { transform: rotate(-10deg); }
-  30% { transform: rotate(16deg); }
-  40% { transform: rotate(-4deg); }
-}
-
 .hero-sub {
   font-size: 1.1rem;
   color: var(--ink-soft);
@@ -112,48 +78,7 @@
   top: -6%; right: -6%;
   background: var(--mint);
   color: var(--ink);
-  transform: rotate(-8deg);
-}
-.sticker-2 {
-  bottom: 6%; left: -10%;
-  transform: rotate(6deg);
-}
-
-/* ============ MARQUEE ============ */
-.marquee-wrap {
-  border-top: 2px solid var(--ink);
-  border-bottom: 2px solid var(--ink);
-  background: var(--ink);
-  overflow: hidden;
-  padding: 0.9rem 0;
-}
-.marquee-track {
-  display: flex;
-  width: max-content;
-  animation: marquee 26s linear infinite;
-  font-family: var(--font-mono);
-  font-weight: 500;
-  font-size: 1rem;
-  letter-spacing: 0.06em;
-  color: var(--cream);
-  white-space: nowrap;
-}
-.marquee-group {
-  display: flex;
-  flex-shrink: 0;
-  gap: 1.4rem;
-  padding-right: 1.4rem;
-  min-width: 100vw;
-  justify-content: space-around;
-}
-.marquee-track span:nth-child(2n) { color: var(--marigold); }
-@keyframes marquee {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
-}
-@media (prefers-reduced-motion: reduce) {
-  .marquee-track { animation: none; }
-  .wave { animation: none; }
+  transform: rotate(-4deg);
 }
 
 /* ============ FEATURED PROJECTS ============ */
@@ -332,7 +257,7 @@
 
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); /* 2x2 on desktop, no orphan */
   gap: 1.5rem;
   max-width: 1100px;
   margin: 0 auto;
@@ -353,16 +278,6 @@
   align-items: center;
   gap: 0.8rem;
   margin-bottom: 1.1rem;
-}
-.skill-icon {
-  width: 42px; height: 42px;
-  border-radius: 12px;
-  border: 2px solid var(--ink);
-  display: grid;
-  place-items: center;
-  color: var(--ink);
-  font-size: 1.05rem;
-  flex-shrink: 0;
 }
 .skill-card-head h3 { font-size: 1.2rem; }
 

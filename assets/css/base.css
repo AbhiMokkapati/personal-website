@@ -25,7 +25,7 @@
   --radius: 22px;
   --shadow-pop: 6px 6px 0 var(--ink);
   --shadow-pop-sm: 4px 4px 0 var(--ink);
-  --ease-pop: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-pop: cubic-bezier(0.25, 1, 0.5, 1); /* ease-out-quart, no overshoot */
 }
 
 * { box-sizing: border-box; }
@@ -98,15 +98,6 @@ footer :focus-visible { outline-color: var(--marigold); }
 
 img { max-width: 100%; display: block; }
 
-.eyebrow {
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
-  color: var(--coral-ink);
-  font-weight: 500;
-}
-
 .squiggle {
   position: relative;
   white-space: nowrap;
@@ -163,10 +154,8 @@ img { max-width: 100%; display: block; }
   border-radius: 100px;
   border: 1.5px solid var(--ink);
   background: var(--paper);
-  transform: rotate(var(--r, -2deg));
   transition: transform 0.25s var(--ease-pop);
 }
-.tag:hover { transform: rotate(0deg) scale(1.06); }
 
 /* ============================================
    Navbar
@@ -318,8 +307,8 @@ footer p {
 /* ---------- scroll reveal ---------- */
 .reveal {
   opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 0.7s var(--ease-pop), transform 0.7s var(--ease-pop);
+  transform: translateY(14px);
+  transition: opacity 0.5s var(--ease-pop), transform 0.5s var(--ease-pop);
 }
 .reveal.in-view {
   opacity: 1;

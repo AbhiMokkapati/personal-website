@@ -65,6 +65,17 @@ document.querySelectorAll("form[data-async-form]").forEach((form) => {
   });
 });
 
+// Pause/play for auto-scrolling photo strips (WCAG 2.2.2)
+document.querySelectorAll("[data-strip-toggle]").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    const paused = btn.closest(".photo-strip").classList.toggle("paused");
+    btn.setAttribute("aria-pressed", String(paused));
+    btn.innerHTML = paused
+      ? '<i class="fa-solid fa-play" aria-hidden="true"></i> Play'
+      : '<i class="fa-solid fa-pause" aria-hidden="true"></i> Pause';
+  });
+});
+
 // Scroll-reveal
 const revealEls = document.querySelectorAll(".reveal");
 if ("IntersectionObserver" in window && revealEls.length) {

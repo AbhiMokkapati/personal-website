@@ -15,8 +15,8 @@
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="628" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="stylesheet" href="assets/css/base.css?v=6" />
-  <link rel="stylesheet" href="index.css?v=6" />
+  <link rel="stylesheet" href="assets/css/base.css?v=7" />
+  <link rel="stylesheet" href="index.css?v=7" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..800;1,9..144,500..700&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -60,12 +60,8 @@
   <main>
     <!-- ============ HERO ============ -->
     <section class="hero">
-      <div class="hero-blob blob-1"></div>
-      <div class="hero-blob blob-2"></div>
-
       <div class="hero-copy">
-        <p class="eyebrow">// software engineer</p>
-        <h1>Hey, I'm Abhi<span class="wave">👋</span><br>I build <span class="squiggle">software</span><br>and data systems.</h1>
+        <h1>Hey, I'm Abhi<br>I build <span class="squiggle">software</span><br>and data systems.</h1>
         <p class="hero-sub">Senior at UC Berkeley studying EECS, graduating May 2027, and looking for full time Software Engineering and ML Engineering roles. I build fullstack apps, data pipelines, and ML tools.</p>
         <div class="hero-actions">
           <a href="projects/projects.html" class="btn btn-coral">See my projects <i class="fa-solid fa-arrow-right"></i></a>
@@ -83,35 +79,26 @@
         <div class="portrait-frame">
           <img src="images/photo-720.jpg" alt="Abhi Mokkapati" width="720" height="900" fetchpriority="high">
         </div>
-        <span class="sticker sticker-1">open to work 🚀</span>
-      </div>
-    </section>
-
-    <!-- ============ MARQUEE ============ -->
-    <section class="marquee-wrap" aria-hidden="true">
-      <div class="marquee-track">
-        <div class="marquee-group"><span>SOFTWARE ENGINEER</span><span>★</span><span>ML ENGINEER</span><span>★</span><span>FULLSTACK</span><span>★</span><span>COMPUTER VISION</span><span>★</span><span>DATA PIPELINES</span><span>★</span><span>SOFTWARE ENGINEER</span><span>★</span><span>ML ENGINEER</span><span>★</span><span>FULLSTACK</span><span>★</span><span>COMPUTER VISION</span><span>★</span><span>DATA PIPELINES</span><span>★</span></div>
-        <div class="marquee-group"><span>SOFTWARE ENGINEER</span><span>★</span><span>ML ENGINEER</span><span>★</span><span>FULLSTACK</span><span>★</span><span>COMPUTER VISION</span><span>★</span><span>DATA PIPELINES</span><span>★</span><span>SOFTWARE ENGINEER</span><span>★</span><span>ML ENGINEER</span><span>★</span><span>FULLSTACK</span><span>★</span><span>COMPUTER VISION</span><span>★</span><span>DATA PIPELINES</span><span>★</span></div>
+        <span class="sticker sticker-1">open to work</span>
       </div>
     </section>
 
     <!-- ============ FEATURED PROJECTS ============ -->
     <section class="featured" id="projects">
-      <p class="eyebrow center">01 // featured projects</p>
       <h2 class="center">Things I've built and shipped.</h2>
       <p class="section-sub center">Three projects I'm proudest of, each with a live demo you can open right now.</p>
 
       <div class="featured-grid">
         <article class="feature-card reveal">
           <div class="feature-media"><img src="projects/images/hall-staff.jpg" alt="Hall Staff Duty sign in page" loading="lazy"></div>
-          <p class="feature-kicker">FULLSTACK / SCHEDULING</p>
           <h3>Hall Staff Scheduler</h3>
+          <p class="feature-kicker">FULLSTACK / SCHEDULING</p>
           <p>A multi-tenant duty scheduling app used by every RA on staff in Unit 1. Postgres row-level security enforces five roles, and a custom greedy plus local-search algorithm builds fair schedules around availability and consecutive-day limits.</p>
           <div class="tag-cloud">
-            <span class="tag" style="--r:-2deg">Next.js</span>
-            <span class="tag" style="--r:1deg">TypeScript</span>
-            <span class="tag" style="--r:-1deg">Supabase</span>
-            <span class="tag" style="--r:2deg">RLS</span>
+            <span class="tag">Next.js</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Supabase</span>
+            <span class="tag">RLS</span>
           </div>
           <div class="feature-links">
             <a href="https://ra-scheduling.vercel.app" target="_blank" rel="noopener">Live demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
@@ -121,14 +108,14 @@
 
         <article class="feature-card reveal">
           <div class="feature-media"><img src="projects/images/waypoint.jpg" alt="Waypoint landing page: Your visa deadlines, watched for you" loading="lazy" width="960" height="540"></div>
-          <p class="feature-kicker">AI AGENTS / HACKATHON WINNER</p>
           <h3>Waypoint</h3>
+          <p class="feature-kicker">AI AGENTS / HACKATHON WINNER</p>
           <p>Won Best Student Use Case at the Berkeley &times; Stanford Grok Bot Hackathon. A Manager Bot and four worker bots check international students' visa deadlines every night, while plain code (never the model) does the date math and nothing is emailed without the student's approval.</p>
           <div class="tag-cloud">
-            <span class="tag" style="--r:1deg">Node.js</span>
-            <span class="tag" style="--r:-2deg">Grok Bots</span>
-            <span class="tag" style="--r:2deg">MCP</span>
-            <span class="tag" style="--r:-1deg">Redis</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Grok Bots</span>
+            <span class="tag">MCP</span>
+            <span class="tag">Redis</span>
           </div>
           <div class="feature-links">
             <a href="https://waypoint-5o4r.onrender.com" target="_blank" rel="noopener">Live demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
@@ -138,14 +125,14 @@
 
         <article class="feature-card reveal">
           <div class="feature-media"><img src="projects/images/f1-predictor.jpg" alt="F1 Race Predictor predictions dashboard" loading="lazy"></div>
-          <p class="feature-kicker">DATA / ML</p>
           <h3>F1 Race Predictor</h3>
+          <p class="feature-kicker">DATA / ML</p>
           <p>A learning-to-rank model (LightGBM, LambdaRank) that predicts full race orderings from FastF1 data, evaluated with time-based splits to avoid leakage. Served by a FastAPI backend and a React dashboard.</p>
           <div class="tag-cloud">
-            <span class="tag" style="--r:-1deg">Python</span>
-            <span class="tag" style="--r:2deg">LightGBM</span>
-            <span class="tag" style="--r:-2deg">FastAPI</span>
-            <span class="tag" style="--r:1deg">React</span>
+            <span class="tag">Python</span>
+            <span class="tag">LightGBM</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">React</span>
           </div>
           <div class="feature-links">
             <a href="https://f1-race-prediction-three.vercel.app/" target="_blank" rel="noopener">Live demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
@@ -162,10 +149,9 @@
     <!-- ============ ABOUT ============ -->
     <section class="about" id="about">
       <div class="about-copy reveal">
-        <p class="eyebrow">02 // about me</p>
         <h2>Fullstack apps, data pipelines, and ML.</h2>
         <p>
-          I'm a senior at UC Berkeley studying Electrical Engineering and Computer Science with a
+          I'm Abhiram (Abhi), a senior at UC Berkeley studying Electrical Engineering and Computer Science with a
           minor in Data Science, graduating in May 2027. I'm looking for full time Software
           Engineering and Machine Learning Engineering roles where I can keep building systems
           that people actually rely on.
@@ -184,16 +170,15 @@
           taught me a lot about evaluating models honestly instead of just chasing accuracy.
         </p>
         <div class="about-stat-row">
-          <div class="stat"><strong>3+</strong><span>years writing code</span></div>
+          <div class="stat"><strong>12</strong><span>projects on this site</span></div>
+          <div class="stat"><strong>8</strong><span>engineers &amp; interns led</span></div>
           <div class="stat"><strong>'27</strong><span>UC Berkeley EECS</span></div>
-          <div class="stat"><strong>CA</strong><span>Berkeley</span></div>
         </div>
       </div>
     </section>
 
     <!-- ============ EXPERIENCE ============ -->
     <section class="experience" id="experience">
-      <p class="eyebrow">03 // education &amp; experience</p>
       <h2>Where I've studied and worked.</h2>
 
       <div class="exp-list">
@@ -224,7 +209,6 @@
             <li>Tracked up to 3 swimmers across 2 cameras and 4-5 lanes at 82% precision and 79% recall (from the metrics after our last training run), with wall touch detection within &plusmn;1 second.</li>
             <li>Authored architecture decision records and camera analyses (1080p vs 4K, H.264), including consolidating Neo4j and Supabase into one Postgres stack to remove a sync layer.</li>
             <li>Built an on deck server that starts on boot, opens a secure Cloudflare tunnel, and registers its public address in Supabase, so coaches can control the pool cameras and receive the live WebSocket feed from any network.</li>
-            <li>Shipped an end to end platform (FastAPI inference services, Supabase, and a Next.js coach app) supporting two cameras and wall touch detection across four to five lanes, built for real teams.</li>
           </ul>
 
           <div class="exp-role-head"><h4>Data Engineer</h4><span>Oct 2025 &ndash; Apr 2026</span></div>
@@ -270,80 +254,75 @@
 
     <!-- ============ SKILLS ============ -->
     <section class="skills" id="skills">
-      <p class="eyebrow center">04 // skills</p>
       <h2 class="center">My toolbox, at a glance.</h2>
       <p class="section-sub center">A living list, updated whenever I fall down a new rabbit hole.</p>
 
       <div class="skills-grid">
         <div class="skill-card reveal">
           <div class="skill-card-head">
-            <span class="skill-icon" style="background:var(--coral)"><i class="fa-solid fa-laptop-code"></i></span>
             <h3>Languages</h3>
           </div>
           <div class="tag-cloud">
-            <span class="tag" style="--r:-3deg">Python</span>
-            <span class="tag" style="--r:2deg">JavaScript</span>
-            <span class="tag" style="--r:-1deg">TypeScript</span>
-            <span class="tag" style="--r:3deg">Java</span>
-            <span class="tag" style="--r:-2deg">SQL</span>
-            <span class="tag" style="--r:1deg">HTML / CSS</span>
-            <span class="tag" style="--r:-2deg">Go</span>
-            <span class="tag" style="--r:2deg">C / C++</span>
+            <span class="tag">Python</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Java</span>
+            <span class="tag">SQL</span>
+            <span class="tag">HTML / CSS</span>
+            <span class="tag">Go</span>
+            <span class="tag">C / C++</span>
           </div>
         </div>
 
         <div class="skill-card reveal">
           <div class="skill-card-head">
-            <span class="skill-icon" style="background:var(--blue)"><i class="fa-solid fa-layer-group"></i></span>
             <h3>Frameworks &amp; Tools</h3>
           </div>
           <div class="tag-cloud">
-            <span class="tag" style="--r:2deg">React</span>
-            <span class="tag" style="--r:-2deg">Node.js</span>
-            <span class="tag" style="--r:1deg">Flask</span>
-            <span class="tag" style="--r:-3deg">Git &amp; GitHub</span>
-            <span class="tag" style="--r:3deg">Docker</span>
-            <span class="tag" style="--r:-1deg">Figma</span>
-            <span class="tag" style="--r:2deg">Next.js</span>
-            <span class="tag" style="--r:-1deg">Socket.IO</span>
-            <span class="tag" style="--r:1deg">Tailwind</span>
-            <span class="tag" style="--r:-2deg">FastAPI</span>
+            <span class="tag">React</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Flask</span>
+            <span class="tag">Git &amp; GitHub</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Figma</span>
+            <span class="tag">Next.js</span>
+            <span class="tag">Socket.IO</span>
+            <span class="tag">Tailwind</span>
+            <span class="tag">FastAPI</span>
           </div>
         </div>
 
         <div class="skill-card reveal">
           <div class="skill-card-head">
-            <span class="skill-icon" style="background:var(--marigold)"><i class="fa-solid fa-database"></i></span>
             <h3>Data &amp; ML</h3>
           </div>
           <div class="tag-cloud">
-            <span class="tag" style="--r:-2deg">Pandas</span>
-            <span class="tag" style="--r:1deg">NumPy</span>
-            <span class="tag" style="--r:-3deg">OpenCV</span>
-            <span class="tag" style="--r:2deg">scikit-learn</span>
-            <span class="tag" style="--r:-1deg">PostgreSQL</span>
-            <span class="tag" style="--r:2deg">MongoDB</span>
-            <span class="tag" style="--r:3deg">YOLOv8</span>
-            <span class="tag" style="--r:-1deg">MediaPipe</span>
-            <span class="tag" style="--r:-2deg">PyTorch</span>
-            <span class="tag" style="--r:1deg">LightGBM</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">OpenCV</span>
+            <span class="tag">scikit-learn</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">YOLOv8</span>
+            <span class="tag">MediaPipe</span>
+            <span class="tag">PyTorch</span>
+            <span class="tag">LightGBM</span>
           </div>
         </div>
 
         <div class="skill-card reveal">
           <div class="skill-card-head">
-            <span class="skill-icon" style="background:var(--mint)"><i class="fa-solid fa-cloud"></i></span>
             <h3>Cloud &amp; Platforms</h3>
           </div>
           <div class="tag-cloud">
-            <span class="tag" style="--r:1deg">AWS</span>
-            <span class="tag" style="--r:-2deg">Firebase</span>
-            <span class="tag" style="--r:3deg">Vercel</span>
-            <span class="tag" style="--r:-1deg">Linux</span>
-            <span class="tag" style="--r:2deg">REST APIs</span>
-            <span class="tag" style="--r:-3deg">CI/CD</span>
-            <span class="tag" style="--r:2deg">Supabase</span>
-            <span class="tag" style="--r:-1deg">Render</span>
+            <span class="tag">AWS</span>
+            <span class="tag">Firebase</span>
+            <span class="tag">Vercel</span>
+            <span class="tag">Linux</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">CI/CD</span>
+            <span class="tag">Supabase</span>
+            <span class="tag">Render</span>
           </div>
         </div>
       </div>
@@ -375,6 +354,6 @@
     </div>
   </footer>
 
-<script src="assets/js/base.js?v=6"></script>
+<script src="assets/js/base.js?v=7"></script>
 </body>
 </html>

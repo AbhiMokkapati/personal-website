@@ -15,8 +15,8 @@
   <meta property="og:image:height" content="628" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="../images/am-logo-96.jpg" />
-  <link rel="stylesheet" href="../assets/css/base.css?v=6" />
-  <link rel="stylesheet" href="projects.css?v=6" />
+  <link rel="stylesheet" href="../assets/css/base.css?v=7" />
+  <link rel="stylesheet" href="projects.css?v=7" />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..800;1,9..144,500..700&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 </head>
@@ -45,7 +45,6 @@
 
   <main>
     <section class="hero-simple">
-      <p class="eyebrow">// what i've been building</p>
       <h1>Personal Projects</h1>
       <p>Selected software, data, and ML projects.</p>
     </section>
@@ -56,17 +55,16 @@
         <div class="project-card featured">
           <div class="project-media">
             <img src="./images/waypoint.jpg" alt="Waypoint landing page: Your visa deadlines, watched for you" width="960" height="540" style="object-position: left center">
-            <span class="project-sticker">🏆</span>
           </div>
           <div class="project-body">
-            <p class="project-tag-line">HACKATHON WINNER · AI AGENTS</p>
             <h2>Waypoint</h2>
+            <p class="project-tag-line">HACKATHON WINNER · AI AGENTS</p>
             <p>Best Student Use Case at the Berkeley &times; Stanford Grok Bot Hackathon (Nov 2026), built with a team of four. A Manager Bot and four worker bots read the government case-status site, X, and the student's inbox every night. Waypoint's own code, never the model, does the date math and sorts each deadline into Act now, Watch, or Clear, and nothing is emailed to another person without the student's one-click approval.</p>
             <div class="tag-cloud">
-              <span class="tag" style="--r:-2deg">Node.js</span>
-              <span class="tag" style="--r:1deg">Grok Bots</span>
-              <span class="tag" style="--r:-1deg">MCP</span>
-              <span class="tag" style="--r:2deg">Redis</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Grok Bots</span>
+              <span class="tag">MCP</span>
+              <span class="tag">Redis</span>
             </div>
             <div class="project-link-row">
               <a href="https://waypoint-5o4r.onrender.com" class="project-link" target="_blank" rel="noopener">Live demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
@@ -78,17 +76,16 @@
         <div class="project-card">
           <div class="project-media">
             <img src="./images/hall-staff.jpg" alt="Hall Staff Duty sign in page" loading="lazy">
-            <span class="project-sticker">🗓️</span>
           </div>
           <div class="project-body">
-            <p class="project-tag-line">FULLSTACK / SCHEDULING</p>
             <h2>Hall Staff Scheduler</h2>
+            <p class="project-tag-line">FULLSTACK / SCHEDULING</p>
             <p>Collects duty availability and generates fair schedules for resident-assistant staff, with shift-change and trade emails and role-based access, built as a multi-tenant app on Supabase row-level security.</p>
             <div class="tag-cloud">
-              <span class="tag" style="--r:2deg">Next.js</span>
-              <span class="tag" style="--r:-1deg">TypeScript</span>
-              <span class="tag" style="--r:1deg">Supabase</span>
-              <span class="tag" style="--r:-2deg">RLS</span>
+              <span class="tag">Next.js</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Supabase</span>
+              <span class="tag">RLS</span>
             </div>
             <div class="project-link-row">
               <a href="https://ra-scheduling.vercel.app" class="project-link" target="_blank" rel="noopener">Live demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
@@ -100,17 +97,16 @@
         <div class="project-card">
           <div class="project-media">
             <img src="./images/f1-predictor.jpg" alt="F1 Race Predictor predictions dashboard" loading="lazy">
-            <span class="project-sticker">🏁</span>
           </div>
           <div class="project-body">
-            <p class="project-tag-line">DATA / ML</p>
             <h2>F1 Race Predictor</h2>
+            <p class="project-tag-line">DATA / ML</p>
             <p>A learning-to-rank model (LightGBM, LambdaRank) that predicts full race orderings from FastF1 data, evaluated with time-based splits to avoid leakage. Served by a FastAPI backend and a React dashboard of upcoming Grand Prix predictions.</p>
             <div class="tag-cloud">
-              <span class="tag" style="--r:-1deg">Python</span>
-              <span class="tag" style="--r:2deg">LightGBM</span>
-              <span class="tag" style="--r:-2deg">FastF1</span>
-              <span class="tag" style="--r:1deg">React</span>
+              <span class="tag">Python</span>
+              <span class="tag">LightGBM</span>
+              <span class="tag">FastF1</span>
+              <span class="tag">React</span>
             </div>
             <div class="project-link-row">
               <a href="https://f1-race-prediction-three.vercel.app/" class="project-link" target="_blank" rel="noopener">Live demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
@@ -122,16 +118,15 @@
         <div class="project-card">
           <div class="project-media">
             <img src="./images/dropbox.jpg" alt="DropboxClone Vault sign in screen" loading="lazy">
-            <span class="project-sticker">🔐</span>
           </div>
           <div class="project-body">
-            <p class="project-tag-line">SYSTEMS / SECURITY</p>
             <h2>Encrypted File Sharing</h2>
+            <p class="project-tag-line">SYSTEMS / SECURITY</p>
             <p>My CS 161 file-sharing project, extended and deployed as a web app: end-to-end encrypted storage in Go. Files are encrypted and integrity checked on the client, sharing happens via signed single use invitations, and revoking access rotates keys so revoked users lose read access going forward.</p>
             <div class="tag-cloud">
-              <span class="tag" style="--r:-2deg">Go</span>
-              <span class="tag" style="--r:1deg">Cryptography</span>
-              <span class="tag" style="--r:-1deg">bbolt</span>
+              <span class="tag">Go</span>
+              <span class="tag">Cryptography</span>
+              <span class="tag">bbolt</span>
             </div>
             <div class="project-link-row">
               <a href="https://dropboxclone-qi61.onrender.com" class="project-link" target="_blank" rel="noopener">Live demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
@@ -143,17 +138,16 @@
         <div class="project-card">
           <div class="project-media">
             <img src="./images/soundwave.jpg" alt="SoundWave Prep Workflow screen" loading="lazy">
-            <span class="project-sticker">🎧</span>
           </div>
           <div class="project-body">
-            <p class="project-tag-line">AUDIO / ML</p>
             <h2>SoundWave</h2>
+            <p class="project-tag-line">AUDIO / ML</p>
             <p>Analyzes a music library to auto detect drops, builds, breakdowns, and vocal sections, then writes them as hot cues into a Rekordbox XML file you import, turning hours of manual cue setting into a few minutes.</p>
             <div class="tag-cloud">
-              <span class="tag" style="--r:-2deg">Python</span>
-              <span class="tag" style="--r:2deg">librosa</span>
-              <span class="tag" style="--r:-1deg">Demucs</span>
-              <span class="tag" style="--r:2deg">Rekordbox XML</span>
+              <span class="tag">Python</span>
+              <span class="tag">librosa</span>
+              <span class="tag">Demucs</span>
+              <span class="tag">Rekordbox XML</span>
             </div>
             <a href="https://github.com/AbhiMokkapati/Soundwave" class="project-link" target="_blank" rel="noopener">View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
           </div>
@@ -162,17 +156,16 @@
         <div class="project-card">
           <div class="project-media">
             <img src="./images/political-bias.jpg" alt="Political Bias Analyzer dashboard" loading="lazy">
-            <span class="project-sticker">📰</span>
           </div>
           <div class="project-body">
-            <p class="project-tag-line">FULLSTACK / DATA</p>
             <h2>Political Bias Analyzer</h2>
+            <p class="project-tag-line">FULLSTACK / DATA</p>
             <p>Pulls live political news from GNews, The Guardian, and the NYT Archive, scores each article for sentiment and lean, and serves it through a live dashboard, refreshed on a schedule via GitHub Actions.</p>
             <div class="tag-cloud">
-              <span class="tag" style="--r:1deg">React</span>
-              <span class="tag" style="--r:-2deg">Node / Express</span>
-              <span class="tag" style="--r:2deg">MongoDB</span>
-              <span class="tag" style="--r:-1deg">Python</span>
+              <span class="tag">React</span>
+              <span class="tag">Node / Express</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">Python</span>
             </div>
             <div class="project-link-row">
               <a href="https://political-bias-analyzer.vercel.app/" class="project-link" target="_blank" rel="noopener">Live demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
@@ -184,17 +177,16 @@
         <div class="project-card">
           <div class="project-media">
             <img src="./images/big-little.jpg" alt="Big Little landing page" loading="lazy">
-            <span class="project-sticker">💌</span>
           </div>
           <div class="project-body">
-            <p class="project-tag-line">FULLSTACK / MATCHING</p>
             <h2>Big Little</h2>
+            <p class="project-tag-line">FULLSTACK / MATCHING</p>
             <p>Runs a club's Big-Little matching from intake form to final reveal: mirrored questionnaires, chat assignment, rankings, a max-weight matching engine with a stability check, and an admin review step.</p>
             <div class="tag-cloud">
-              <span class="tag" style="--r:-2deg">Next.js</span>
-              <span class="tag" style="--r:1deg">TypeScript</span>
-              <span class="tag" style="--r:-1deg">Supabase</span>
-              <span class="tag" style="--r:2deg">Tailwind</span>
+              <span class="tag">Next.js</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Supabase</span>
+              <span class="tag">Tailwind</span>
             </div>
             <div class="project-link-row">
               <a href="https://big-little-five.vercel.app" class="project-link" target="_blank" rel="noopener">Live demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
@@ -203,20 +195,19 @@
           </div>
         </div>
 
-        <div class="project-card">
+        <div class="project-card featured">
           <div class="project-media">
             <img src="./images/uno.jpg" alt="Uno Online create game screen" loading="lazy">
-            <span class="project-sticker">🃏</span>
           </div>
           <div class="project-body">
-            <p class="project-tag-line">REAL-TIME / GAMES</p>
             <h2>Uno Online</h2>
+            <p class="project-tag-line">REAL-TIME / GAMES</p>
             <p>Multiplayer Uno in the browser with shareable join codes and optional house rules. A server-authoritative game engine on Socket.IO handles turns, rooms, and per-player rejoin tokens.</p>
             <div class="tag-cloud">
-              <span class="tag" style="--r:-1deg">React</span>
-              <span class="tag" style="--r:2deg">TypeScript</span>
-              <span class="tag" style="--r:-2deg">Socket.IO</span>
-              <span class="tag" style="--r:1deg">Node / Express</span>
+              <span class="tag">React</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Socket.IO</span>
+              <span class="tag">Node / Express</span>
             </div>
             <div class="project-link-row">
               <a href="https://uno-online-omega.vercel.app" class="project-link" target="_blank" rel="noopener">Live demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
@@ -225,80 +216,42 @@
           </div>
         </div>
 
-        <div class="project-card">
-          <div class="project-media icon-tile" style="background:var(--mint)">
-            <i class="fa-solid fa-images"></i>
-            <span class="project-sticker">📸</span>
-          </div>
-          <div class="project-body">
-            <p class="project-tag-line">DESKTOP / COMPUTER VISION</p>
-            <h2>Photo Library Manager</h2>
-            <p>A native Windows app that indexes a photo library with face &amp; object recognition, clusters faces into people you name once, and proposes a folder/rename structure it only applies once you approve it.</p>
-            <div class="tag-cloud">
-              <span class="tag" style="--r:2deg">Python</span>
-              <span class="tag" style="--r:-2deg">PySide6</span>
-              <span class="tag" style="--r:1deg">InsightFace</span>
-              <span class="tag" style="--r:-1deg">YOLOv8</span>
-            </div>
-            <a href="https://github.com/AbhiMokkapati/photo-library-manager" class="project-link" target="_blank" rel="noopener">View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-media icon-tile" style="background:var(--marigold)">
-            <i class="fa-solid fa-tv"></i>
-            <span class="project-sticker">📺</span>
-          </div>
-          <div class="project-body">
-            <p class="project-tag-line">NETWORKING</p>
-            <h2>ScreenCast</h2>
-            <p>Turns an iPad into a touch-enabled second Windows screen over WiFi, streaming H.264 from a Node.js server with FFmpeg encoding, with no iPad app needed.</p>
-            <div class="tag-cloud">
-              <span class="tag" style="--r:2deg">Node.js</span>
-              <span class="tag" style="--r:-1deg">FFmpeg</span>
-              <span class="tag" style="--r:2deg">WebCodecs</span>
-            </div>
-            <a href="https://github.com/AbhiMokkapati/screencast" class="project-link" target="_blank" rel="noopener">View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-media icon-tile" style="background:var(--marigold)">
-            <i class="fa-solid fa-download"></i>
-            <span class="project-sticker">🎵</span>
-          </div>
-          <div class="project-body">
-            <p class="project-tag-line">DESKTOP / TOOLS</p>
-            <h2>YouTube to MP3</h2>
-            <p>A desktop GUI and CLI for downloading audio and playlists as MP3, built on yt-dlp and ffmpeg, with parallel downloads, input validation, and filename sanitization.</p>
-            <div class="tag-cloud">
-              <span class="tag" style="--r:1deg">Python</span>
-              <span class="tag" style="--r:-2deg">yt-dlp</span>
-              <span class="tag" style="--r:2deg">ffmpeg</span>
-            </div>
-            <a href="https://github.com/AbhiMokkapati/youtube-to-mp3" class="project-link" target="_blank" rel="noopener">View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-media icon-tile" style="background:var(--blue-deep)">
-            <i class="fa-solid fa-table-cells"></i>
-            <span class="project-sticker">🎮</span>
-          </div>
-          <div class="project-body">
-            <p class="project-tag-line">AI / GAMES</p>
-            <h2>2048 Solver Sidekick</h2>
-            <p>An always on top desktop popup that watches a live 2048 game on screen, runs an expectimax search to find the best move, and shows it to you, or plays the game for you.</p>
-            <div class="tag-cloud">
-              <span class="tag" style="--r:-2deg">Python</span>
-              <span class="tag" style="--r:1deg">Tkinter</span>
-              <span class="tag" style="--r:-1deg">Expectimax</span>
-            </div>
-            <a href="https://github.com/AbhiMokkapati/2048-solver" class="project-link" target="_blank" rel="noopener">View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </div>
-
       </div>
+    </section>
+
+    <section class="content tools">
+      <h2 class="tools-title">Smaller tools</h2>
+      <p class="tools-sub">Desktop utilities I built to fix my own problems. Public on GitHub.</p>
+      <ul class="tool-list">
+        <li class="tool-item">
+          <div class="tool-head">
+            <h3><a href="https://github.com/AbhiMokkapati/photo-library-manager" target="_blank" rel="noopener">Photo Library Manager <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></h3>
+            <span class="tool-meta">Python · PySide6 · InsightFace · YOLOv8</span>
+          </div>
+          <p>A native Windows app that indexes a photo library with face &amp; object recognition, clusters faces into people you name once, and proposes a folder/rename structure it only applies once you approve it.</p>
+        </li>
+        <li class="tool-item">
+          <div class="tool-head">
+            <h3><a href="https://github.com/AbhiMokkapati/screencast" target="_blank" rel="noopener">ScreenCast <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></h3>
+            <span class="tool-meta">Node.js · FFmpeg · WebCodecs</span>
+          </div>
+          <p>Turns an iPad into a touch-enabled second Windows screen over WiFi, streaming H.264 from a Node.js server with FFmpeg encoding, with no iPad app needed.</p>
+        </li>
+        <li class="tool-item">
+          <div class="tool-head">
+            <h3><a href="https://github.com/AbhiMokkapati/youtube-to-mp3" target="_blank" rel="noopener">YouTube to MP3 <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></h3>
+            <span class="tool-meta">Python · yt-dlp · ffmpeg</span>
+          </div>
+          <p>A desktop GUI and CLI for downloading audio and playlists as MP3, built on yt-dlp and ffmpeg, with parallel downloads, input validation, and filename sanitization.</p>
+        </li>
+        <li class="tool-item">
+          <div class="tool-head">
+            <h3><a href="https://github.com/AbhiMokkapati/2048-solver" target="_blank" rel="noopener">2048 Solver Sidekick <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></h3>
+            <span class="tool-meta">Python · Tkinter · Expectimax</span>
+          </div>
+          <p>An always on top desktop popup that watches a live 2048 game on screen, runs an expectimax search to find the best move, and shows it to you, or plays the game for you.</p>
+        </li>
+      </ul>
     </section>
 
     <section class="cta">
@@ -326,6 +279,6 @@
     </div>
   </footer>
 
-<script src="../assets/js/base.js?v=6"></script>
+<script src="../assets/js/base.js?v=7"></script>
 </body>
 </html>

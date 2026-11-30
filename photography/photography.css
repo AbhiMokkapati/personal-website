@@ -35,7 +35,27 @@
   width: max-content;
   animation: strip-scroll 38s linear infinite;
 }
-.photo-strip:hover .strip-track { animation-play-state: paused; }
+.photo-strip:hover .strip-track,
+.photo-strip.paused .strip-track { animation-play-state: paused; }
+.photo-strip { position: relative; }
+.strip-toggle {
+  position: absolute;
+  right: clamp(1.25rem, 5vw, 3.5rem);
+  bottom: 1rem;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  min-height: 36px;
+  padding: 0.35em 0.9em;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--ink);
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  border-radius: 100px;
+  cursor: pointer;
+}
 .strip-track img {
   width: 220px;
   height: 280px;
@@ -53,5 +73,6 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .strip-track { animation: none; }
+  .strip-toggle { display: none; }
 }
 
