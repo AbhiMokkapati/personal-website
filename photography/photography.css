@@ -16,7 +16,8 @@
   color: var(--ink);
 }
 .contact-form select:focus {
-  outline: none;
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
   box-shadow: 4px 4px 0 var(--marigold);
 }
 .contact-form input[type="date"] { min-height: 3em; }

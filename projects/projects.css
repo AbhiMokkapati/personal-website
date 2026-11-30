@@ -130,7 +130,7 @@ a.project-card { cursor: pointer; }
   font-family: var(--font-mono);
   font-size: 0.75rem;
   letter-spacing: 0.1em;
-  color: var(--coral-deep);
+  color: var(--coral-ink);
   margin: 0 0 0.4rem;
 }
 .project-body h2 {

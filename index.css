@@ -111,7 +111,7 @@
 .sticker-1 {
   top: -6%; right: -6%;
   background: var(--mint);
-  color: var(--paper);
+  color: var(--ink);
   transform: rotate(-8deg);
 }
 .sticker-2 {
@@ -153,6 +153,7 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .marquee-track { animation: none; }
+  .wave { animation: none; }
 }
 
 /* ============ FEATURED PROJECTS ============ */
@@ -192,9 +193,9 @@
 .feature-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .feature-kicker {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.78rem;
   letter-spacing: 0.08em;
-  color: var(--coral);
+  color: var(--coral-ink);
   margin: 0 0 0.3rem;
 }
 .feature-card h3 { font-size: 1.35rem; margin-bottom: 0.5rem; }
@@ -388,5 +389,6 @@
 /* ============ RESPONSIVE ============ */
 @media (max-width: 900px) {
   .hero { grid-template-columns: 1fr; }
-  .hero-portrait { order: -1; }
+  /* copy first on phones so the role and CTAs land in the first screen */
+  .portrait-frame { width: min(260px, 64vw); }
 }
