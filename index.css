@@ -5,7 +5,7 @@
   grid-template-columns: 1.1fr 0.9fr;
   gap: 2rem;
   align-items: center;
-  padding: clamp(3rem, 8vw, 6rem) clamp(1.25rem, 5vw, 3.5rem) clamp(4rem, 8vw, 6rem);
+  padding: clamp(3rem, 8vw, 6rem) clamp(1.25rem, 5vw, 3.5rem) clamp(1.5rem, 3vw, 2.5rem);
   overflow: hidden;
 }
 
@@ -85,7 +85,7 @@
 .featured {
   max-width: 1180px;
   margin: 0 auto;
-  padding: clamp(3.5rem, 8vw, 5.5rem) clamp(1.25rem, 5vw, 3.5rem);
+  padding: clamp(2rem, 4vw, 3rem) clamp(1.25rem, 5vw, 3.5rem) clamp(3.5rem, 8vw, 5.5rem);
 }
 .featured h2 {
   font-size: clamp(1.9rem, 3.6vw, 2.6rem);
